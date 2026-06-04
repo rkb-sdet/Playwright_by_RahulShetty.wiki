@@ -421,5 +421,3 @@ Next you’ll likely learn:
 
 ***
 
-Keep going Rohit 🚀  
-You’re now moving into **real automation engineer level concepts** 🔥
